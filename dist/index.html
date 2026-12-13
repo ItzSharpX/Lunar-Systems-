@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Qq/uoXbrEnjJ6L8KD8GicBffFCZgSQYA4VAEfHIXfGU='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://cdn.discordapp.com; connect-src 'self' https://discord.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>LUNAR SYSTEMS — Premium Minecraft Network</title>
+  <meta name="description" content="LUNAR SYSTEMS: Minecraft Network con SMP, Lifesteal, Duels e Crystal PvP. Community Discord e bot proprietari con Ticket AI." />
+  <meta name="theme-color" content="#05040b" />
+  <meta property="og:title" content="LUNAR SYSTEMS — Premium Minecraft Network" />
+  <meta property="og:description" content="La tua prossima esperienza Minecraft. SMP, Lifesteal, Duels, Crystal PvP." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="./logo.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"LUNAR SYSTEMS","description":"Premium Minecraft Network","sameAs":["https://discord.gg/DaaJMkDbbg"]}</script>
+  <script type="module" crossorigin src="./assets/index-Bl-c-qSC.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-vwf9ASQa.css">
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" role="status" aria-live="polite">
+    <div class="ld-center">
+      <div class="ld-ring">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" class="ld-track"/><circle cx="100" cy="100" r="92" class="ld-bar"/></svg>
+        <img src="./logo.png" alt="LUNAR SYSTEMS" class="ld-logo" />
+        <span class="ld-sheen"></span>
+      </div>
+      <div class="ld-meta"><span class="ld-status">Inizializzazione</span><span class="ld-pct">000</span></div>
+    </div>
+    <div class="ld-lines"><span></span><span></span><span></span></div>
+  </div>
+
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="scrim" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <canvas id="trail" aria-hidden="true"></canvas>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#/" data-sfx aria-label="LUNAR SYSTEMS Home">
+        <span class="brand-mark"><img src="./logo.png" alt="" /></span>
+        <span class="brand-word"><b>LUNAR</b><small>SYSTEMS</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Principale">
+        <a href="#/" data-nav="/" data-sfx>Home</a>
+        <div class="dd">
+          <a href="#/modes" data-nav="/modes" data-sfx>Game Modes <i class="caret"></i></a>
+          <div class="dd-menu glass">
+            <a href="#/modes/smp" data-sfx><span style="--ac:#5eead4"></span>SMP</a>
+            <a href="#/modes/lifesteal" data-sfx><span style="--ac:#ff3b4e"></span>Lifesteal</a>
+            <a href="#/modes/duels" data-sfx><span style="--ac:#ffc857"></span>Duels</a>
+            <a href="#/modes/crystal-pvp" data-sfx><span style="--ac:#d58cff"></span>Crystal PvP</a>
+          </div>
+        </div>
+        <a href="#/discord" data-nav="/discord" data-sfx>Discord</a>
+        <div class="dd">
+          <a href="#/bots" data-nav="/bots" data-sfx>Bots <i class="caret"></i></a>
+          <div class="dd-menu glass">
+            <a href="#/bots/ticket-ai" data-sfx><span style="--ac:#8b7bff"></span>Ticket AI</a>
+            <a href="#/bots/lunar-bot" data-sfx><span style="--ac:#5ad1ff"></span>Lunar Systems Bot</a>
+          </div>
+        </div>
+        <a href="#/about" data-nav="/about" data-sfx>About</a>
+        <a href="#/faq" data-nav="/faq" data-sfx>FAQ</a>
+      </nav>
+      <div class="nav-right">
+        <button class="icon-btn" data-audio aria-label="Attiva o disattiva i suoni" aria-pressed="false"><span class="eq"><i></i><i></i><i></i><i></i></span></button>
+        <button class="btn btn-primary btn-sm nav-play" data-play data-sfx><span class="btn-shine"></span><span>PLAY NOW</span></button>
+        <button class="burger" aria-label="Apri menu" aria-expanded="false" data-burger><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mmenu" id="mmenu" aria-hidden="true">
+    <nav>
+      <a href="#/" data-sfx><small>00</small>Home</a>
+      <a href="#/modes" data-sfx><small>01</small>Game Modes</a>
+      <div class="mm-sub"><a href="#/modes/smp">SMP</a><a href="#/modes/lifesteal">Lifesteal</a><a href="#/modes/duels">Duels</a><a href="#/modes/crystal-pvp">Crystal PvP</a></div>
+      <a href="#/discord" data-sfx><small>02</small>Discord</a>
+      <a href="#/bots" data-sfx><small>03</small>Bots</a>
+      <div class="mm-sub"><a href="#/bots/ticket-ai">Ticket AI</a><a href="#/bots/lunar-bot">Lunar Systems Bot</a></div>
+      <a href="#/about" data-sfx><small>04</small>About</a>
+      <a href="#/faq" data-sfx><small>05</small>FAQ</a>
+    </nav>
+    <div class="mm-foot"><a href="#/privacy">Privacy</a><a href="#/terms">Terms</a></div>
+  </div>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer" id="footer">
+    <div class="wrap">
+      <div class="ft-top">
+        <div class="ft-brand">
+          <img src="./logo.png" alt="LUNAR SYSTEMS" />
+          <p>Network Minecraft premium: SMP, Lifesteal, Duels e Crystal PvP, con una community attiva su Discord.</p>
+          <button class="ip-chip ft-ip" data-play data-sfx aria-label="Indirizzo del server"><span class="ipc-k">IP</span><span class="ipc-v soon" data-ft-ip>IP in arrivo</span></button>
+        </div>
+        <div class="ft-cols">
+          <div><h4>Modalità</h4><a href="#/modes">Tutte le modalità</a><a href="#/modes/smp">SMP</a><a href="#/modes/lifesteal">Lifesteal</a><a href="#/modes/duels">Duels</a><a href="#/modes/crystal-pvp">Crystal PvP</a></div>
+          <div><h4>Community</h4><a href="#/discord">Discord</a><a href="https://discord.gg/DaaJMkDbbg" target="_blank" rel="noopener noreferrer">Join Discord</a><a href="https://dsc.gg/lunarsytems" target="_blank" rel="noopener noreferrer">Invito alternativo</a><a href="#/about">About Us</a><a href="#/faq">FAQ</a></div>
+          <div><h4>Bot</h4><a href="#/bots">Tutti i bot</a><a href="#/bots/ticket-ai">Ticket AI</a><a href="#/bots/lunar-bot">Lunar Systems Bot</a></div>
+          <div><h4>Legale</h4><a href="#/privacy">Privacy Policy</a><a href="#/terms">Terms of Service</a></div>
+        </div>
+      </div>
+      <div class="ft-giant" aria-hidden="true">LUNAR SYSTEMS</div>
+      <div class="ft-bottom">
+        <span>© 2026 LUNAR SYSTEMS. Non affiliato a Mojang Studios o Microsoft.</span>
+        <a href="https://discord.gg/DaaJMkDbbg" target="_blank" rel="noopener noreferrer">discord.gg/DaaJMkDbbg</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed controls -->
+  <div class="dock" aria-label="Preferenze">
+    <button class="dock-btn" data-snow aria-pressed="true" title="Neve"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Neve</span></button>
+    <button class="dock-btn" data-perf aria-pressed="false" title="Modalità prestazioni"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Prestazioni</span></button>
+  </div>
+  <button class="totop" aria-label="Torna su" data-totop><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" class="tt-track"/><circle cx="24" cy="24" r="22" class="tt-bar"/></svg><i></i></button>
+
+  <div class="cursor" aria-hidden="true"><span class="c-ring"></span><span class="c-dot"></span></div>
+
+  <!-- Transition curtain -->
+  <div class="curtain" aria-hidden="true">
+    <div class="cu-panel"></div>
+    <div class="cu-label"><span class="cu-idx">00</span><span class="cu-name">HOME</span><span class="cu-line"></span></div>
+  </div>
+
+  <!-- Play modal -->
+  <div class="modal" id="playModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" hidden>
+    <div class="modal-bg" data-close></div>
+    <div class="modal-card glass">
+      <button class="modal-x" data-close aria-label="Chiudi">×</button>
+      <p class="kicker"><span class="kdot"></span>Play Now</p>
+      <h3 id="pmTitle">Entra in LUNAR SYSTEMS</h3>
+      <div class="pm-body"></div>
+    </div>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p style="padding:2rem;color:#fff">LUNAR SYSTEMS richiede JavaScript per l’esperienza 3D. Discord: https://discord.gg/DaaJMkDbbg</p></noscript>
+</body>
+</html>
